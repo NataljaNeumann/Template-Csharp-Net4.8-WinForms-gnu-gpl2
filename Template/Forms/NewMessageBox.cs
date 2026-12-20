@@ -210,7 +210,7 @@ namespace Template.Forms
                     Size = new Size(Math.Max(Size.Width + ((Label)oSender).Size.Width - m_oOldSize.Width, m_btnNo.Right - m_btnYes.Left + (m_btnNo.Left-m_btnYes.Right)*3),
                                     Size.Height + ((Label)oSender).Size.Height - m_oOldSize.Height);
 
-                    m_lblMessageText.Top = m_ctlPictureBox.Bottom + (m_btnNo.Left - m_btnYes.Right)*2;
+                    m_lblMessageText.Top = (m_ctlPictureBox?.Bottom ?? ClientRectangle.Top) + (m_btnNo.Left - m_btnYes.Right) * 2;
                 }
             }
         }
